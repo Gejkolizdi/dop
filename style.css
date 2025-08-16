@@ -1,0 +1,45 @@
+body{
+margin: 0;
+font-family: arian;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 500px;
+}
+
+.container{
+    display: flex;
+flex: wrap;
+gap: 15px;
+justify-content: center;
+}
+
+button{
+padding: 15px 25px;
+bottom: none;
+border-radius: 10px;
+font-style: 15px;
+color: aliceblue;
+cursor: pointer;
+transform: 0.3s;
+}
+
+button:hover{
+transform: scale(1.1);
+}
+
+.red{
+background-color: red;
+}
+.green{
+background-color: green;
+}
+.blue{
+    background-color: blue;
+}
+.purple{
+    background-color: purple;
+}
+.orang{
+    background-color: orange;
+}
